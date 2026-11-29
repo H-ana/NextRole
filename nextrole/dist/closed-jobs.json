@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1795949120.521517,
+  "updated_at": 1795961061.137566,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -981,6 +981,20 @@
       "url": "https://in.indeed.com/viewjob?jk=b2157b8763a5f005",
       "status": "closed",
       "checked_at": 1795900125.2817967,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.bayt.com/en/india/jobs/hardware-engineering-technical-leader-pcb-design-engineer-allegra-cadence-eda-tool-python-75484970",
+      "url": "https://www.bayt.com/en/india/jobs/hardware-engineering-technical-leader-pcb-design-engineer-allegra-cadence-eda-tool-python-75484970/",
+      "status": "closed",
+      "checked_at": 1795961051.657004,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.bayt.com/en/india/jobs/hardware-engineer-pcb-design-engineer-cadence-eda-tool-allegro-9-13-years-75485087",
+      "url": "https://www.bayt.com/en/india/jobs/hardware-engineer-pcb-design-engineer-cadence-eda-tool-allegro-9-13-years-75485087/",
+      "status": "closed",
+      "checked_at": 1795961051.657004,
       "quote": "position is filled"
     }
   ]
