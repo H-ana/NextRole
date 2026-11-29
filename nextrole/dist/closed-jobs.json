@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1795961655.26027,
+  "updated_at": 1795980724.235064,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -995,6 +995,20 @@
       "url": "https://www.bayt.com/en/india/jobs/hardware-engineer-pcb-design-engineer-cadence-eda-tool-allegro-9-13-years-75485087/",
       "status": "closed",
       "checked_at": 1795961051.657004,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:703a14cfcf929539",
+      "url": "https://in.indeed.com/viewjob?jk=703a14cfcf929539",
+      "status": "closed",
+      "checked_at": 1795980717.5749779,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:09b7e71d8eba0fea",
+      "url": "https://in.indeed.com/viewjob?jk=09b7e71d8eba0fea",
+      "status": "closed",
+      "checked_at": 1795980717.5749779,
       "quote": "position is filled"
     }
   ]
