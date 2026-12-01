@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1796161237.071704,
+  "updated_at": 1796167116.4660606,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1079,6 +1079,27 @@
       "url": "https://in.indeed.com/viewjob?jk=89e6c093b83453a6",
       "status": "closed",
       "checked_at": 1796161231.240291,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.bayt.com/en/india/jobs/software-engineer-qa-automation-python-l2-l3-network-layer-dataplane-75531758",
+      "url": "https://www.bayt.com/en/india/jobs/software-engineer-qa-automation-python-l2-l3-network-layer-dataplane-75531758/",
+      "status": "closed",
+      "checked_at": 1796167104.646,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.bayt.com/en/india/jobs/software-engineer-tool-testing-pytest-python-swig-75531628",
+      "url": "https://www.bayt.com/en/india/jobs/software-engineer-tool-testing-pytest-python-swig-75531628/",
+      "status": "closed",
+      "checked_at": 1796167104.646,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.bayt.com/en/india/jobs/senior-software-engineer-system-qa-system-design-l2-l3-dataplane-forwarding-75531572",
+      "url": "https://www.bayt.com/en/india/jobs/senior-software-engineer-system-qa-system-design-l2-l3-dataplane-forwarding-75531572/",
+      "status": "closed",
+      "checked_at": 1796167104.646,
       "quote": "position is filled"
     }
   ]
