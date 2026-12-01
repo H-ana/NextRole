@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1796092515.5002942,
+  "updated_at": 1796094423.4456642,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1037,6 +1037,20 @@
       "url": "https://in.indeed.com/viewjob?jk=b13847442cbaa6a4",
       "status": "closed",
       "checked_at": 1796092509.9955444,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.bayt.com/en/india/jobs/software-engineer-2-4years-ai-native-python-golang-java-75527333",
+      "url": "https://www.bayt.com/en/india/jobs/software-engineer-2-4years-ai-native-python-golang-java-75527333/",
+      "status": "closed",
+      "checked_at": 1796094415.1505675,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.glassdoor.co.in/job-listing/j?jl=1010311746080",
+      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010311746080",
+      "status": "closed",
+      "checked_at": 1796094415.1505675,
       "quote": "position is filled"
     }
   ]
