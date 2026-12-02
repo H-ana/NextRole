@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1796167702.2280974,
+  "updated_at": 1796233321.9165316,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1100,6 +1100,34 @@
       "url": "https://www.bayt.com/en/india/jobs/senior-software-engineer-system-qa-system-design-l2-l3-dataplane-forwarding-75531572/",
       "status": "closed",
       "checked_at": 1796167104.646,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:ce123ea7e518ca6d",
+      "url": "https://in.indeed.com/viewjob?jk=ce123ea7e518ca6d",
+      "status": "closed",
+      "checked_at": 1796233316.9275706,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:a0924eaf24f3ca14",
+      "url": "https://in.indeed.com/viewjob?jk=a0924eaf24f3ca14",
+      "status": "closed",
+      "checked_at": 1796233316.9275706,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:3e6736840062255a",
+      "url": "https://in.indeed.com/viewjob?jk=3e6736840062255a",
+      "status": "closed",
+      "checked_at": 1796233316.9275706,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:4bdbc742519f53c8",
+      "url": "https://in.indeed.com/viewjob?jk=4bdbc742519f53c8",
+      "status": "closed",
+      "checked_at": 1796233316.9275706,
       "quote": "position is filled"
     }
   ]
