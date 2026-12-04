@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1796327119.7841513,
+  "updated_at": 1796348098.1880286,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1156,6 +1156,41 @@
       "url": "https://in.indeed.com/viewjob?jk=73c3cff84cffdc71",
       "status": "closed",
       "checked_at": 1796327112.039952,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.glassdoor.co.in/job-listing/j?jl=1010343855277",
+      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010343855277",
+      "status": "closed",
+      "checked_at": 1796348092.6461217,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.glassdoor.co.in/job-listing/j?jl=1010341396196",
+      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010341396196",
+      "status": "closed",
+      "checked_at": 1796348092.6461217,
+      "quote": "position is filled"
+    },
+    {
+      "key": "url:https://www.glassdoor.co.in/job-listing/j?jl=1010343855352",
+      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010343855352",
+      "status": "closed",
+      "checked_at": 1796348092.6461217,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:0479871339a27310",
+      "url": "https://in.indeed.com/viewjob?jk=0479871339a27310",
+      "status": "closed",
+      "checked_at": 1796348092.6461217,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:2e3ef8b047fcdc7e",
+      "url": "https://in.indeed.com/viewjob?jk=2e3ef8b047fcdc7e",
+      "status": "closed",
+      "checked_at": 1796348092.6461217,
       "quote": "position is filled"
     }
   ]
