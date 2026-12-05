@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1796473118.9494746,
+  "updated_at": 1796492721.946429,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1247,6 +1247,13 @@
       "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010345295029",
       "status": "closed",
       "checked_at": 1796427883.159361,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:5c1df51b76765640",
+      "url": "https://in.indeed.com/viewjob?jk=5c1df51b76765640",
+      "status": "closed",
+      "checked_at": 1796492712.370507,
       "quote": "position is filled"
     }
   ]
