@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1797404980.108897,
+  "updated_at": 1797414931.918004,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1499,6 +1499,20 @@
       "url": "https://in.indeed.com/viewjob?jk=f29f8387d00eb28a",
       "status": "closed",
       "checked_at": 1797343993.0830514,
+      "quote": "position is filled"
+    },
+    {
+      "key": "naukri:041226502012",
+      "url": "https://www.naukri.com/job-listings-software-engineer-wi-fi-qa-test-automation-cisco-bengaluru-6-to-11-years-041226502012",
+      "status": "closed",
+      "checked_at": 1797414919.9521444,
+      "quote": "position is filled"
+    },
+    {
+      "key": "naukri:041226503905",
+      "url": "https://www.naukri.com/job-listings-software-engineer-wi-fi-qa-test-automation-cisco-bengaluru-5-to-10-years-041226503905",
+      "status": "closed",
+      "checked_at": 1797414919.9521444,
       "quote": "position is filled"
     }
   ]
