@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1797561145.2751513,
+  "updated_at": 1797574839.1281781,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1541,6 +1541,13 @@
       "url": "https://in.indeed.com/viewjob?jk=bcdf6eb344125605",
       "status": "closed",
       "checked_at": 1797542448.6238985,
+      "quote": "position is filled"
+    },
+    {
+      "key": "linkedin:4503222255",
+      "url": "https://www.linkedin.com/jobs/view/4503222255",
+      "status": "closed",
+      "checked_at": 1797574826.7478354,
       "quote": "position is filled"
     }
   ]
