@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1798112818.4998894,
+  "updated_at": 1798138871.6677232,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1772,6 +1772,27 @@
       "url": "https://www.linkedin.com/jobs/view/4498242725",
       "status": "closed",
       "checked_at": 1798054858.1990342,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:f0e6809711fac320",
+      "url": "https://in.indeed.com/viewjob?jk=f0e6809711fac320",
+      "status": "closed",
+      "checked_at": 1798138865.9306517,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:74ca9e318e1021a1",
+      "url": "https://in.indeed.com/viewjob?jk=74ca9e318e1021a1",
+      "status": "closed",
+      "checked_at": 1798138865.9306517,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:db7768ae6f7f18c1",
+      "url": "https://in.indeed.com/viewjob?jk=db7768ae6f7f18c1",
+      "status": "closed",
+      "checked_at": 1798138865.9306517,
       "quote": "position is filled"
     }
   ]
