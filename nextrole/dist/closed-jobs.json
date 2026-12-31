@@ -1,7 +1,7 @@
 {
   "format": "nextrole-closed-jobs",
   "version": 1,
-  "updated_at": 1798702517.9638805,
+  "updated_at": 1798731132.8172536,
   "entries": [
     {
       "key": "linkedin:4487032589",
@@ -1849,6 +1849,13 @@
       "url": "https://www.bayt.com/en/india/jobs/senior-software-engineer-75783956/",
       "status": "closed",
       "checked_at": 1798701921.7069197,
+      "quote": "position is filled"
+    },
+    {
+      "key": "indeed:b9c391d730a5d9bf",
+      "url": "https://in.indeed.com/viewjob?jk=b9c391d730a5d9bf",
+      "status": "closed",
+      "checked_at": 1798731125.6685798,
       "quote": "position is filled"
     }
   ]
